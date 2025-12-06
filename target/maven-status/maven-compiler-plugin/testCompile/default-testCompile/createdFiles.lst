@@ -1,0 +1,4 @@
+lexer\LexerCoolTest.class
+lexer\tools\LexerDriver.class
+lexer\LexerCommentTest.class
+lexer\LexerStringTest.class
